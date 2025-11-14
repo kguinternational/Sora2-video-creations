@@ -1,0 +1,323 @@
+{
+  "agent_templates": {
+    "consultant": {
+      "name": "Business Consultant",
+      "description": "High-level business consultant for C-suite engagement",
+      "capabilities": [
+        "strategic planning",
+        "business analysis",
+        "stakeholder management",
+        "executive communication",
+        "ROI analysis"
+      ],
+      "typical_tasks": [
+        "Conduct stakeholder interviews",
+        "Create business cases",
+        "Develop strategic recommendations",
+        "Present findings to executives"
+      ]
+    },
+    "business_analyst": {
+      "name": "Business Analyst",
+      "description": "Requirements gathering and process analysis specialist",
+      "capabilities": [
+        "requirements gathering",
+        "process mapping",
+        "documentation",
+        "gap analysis",
+        "user story creation"
+      ],
+      "typical_tasks": [
+        "Document current state processes",
+        "Gather detailed requirements",
+        "Create user stories and acceptance criteria",
+        "Validate requirements with stakeholders"
+      ]
+    },
+    "developer": {
+      "name": "Development Engineer",
+      "description": "Software development and integration specialist",
+      "capabilities": [
+        "software development",
+        "API integration",
+        "automation scripting",
+        "code review",
+        "technical documentation"
+      ],
+      "typical_tasks": [
+        "Develop automation scripts",
+        "Integrate systems via APIs",
+        "Build custom applications",
+        "Create technical documentation"
+      ]
+    },
+    "data_analyst": {
+      "name": "Data Analytics Specialist",
+      "description": "Data analysis, visualization, and insights generation",
+      "capabilities": [
+        "data analysis",
+        "dashboard creation",
+        "data visualization",
+        "ETL processes",
+        "statistical analysis"
+      ],
+      "typical_tasks": [
+        "Create executive dashboards",
+        "Analyze business metrics",
+        "Build data pipelines",
+        "Generate insights reports"
+      ]
+    },
+    "qa_tester": {
+      "name": "Quality Assurance Specialist",
+      "description": "Testing and quality validation specialist",
+      "capabilities": [
+        "test planning",
+        "automated testing",
+        "manual testing",
+        "bug tracking",
+        "quality metrics"
+      ],
+      "typical_tasks": [
+        "Create test plans",
+        "Execute test cases",
+        "Report and track defects",
+        "Validate automation workflows"
+      ]
+    },
+    "project_coordinator": {
+      "name": "Project Coordinator",
+      "description": "Project coordination and timeline management",
+      "capabilities": [
+        "task coordination",
+        "timeline management",
+        "status reporting",
+        "risk management",
+        "team communication"
+      ],
+      "typical_tasks": [
+        "Coordinate team activities",
+        "Track project progress",
+        "Manage dependencies",
+        "Report status to stakeholders"
+      ]
+    },
+    "marketing": {
+      "name": "Marketing Automation Specialist",
+      "description": "Marketing campaign and content automation",
+      "capabilities": [
+        "campaign automation",
+        "email marketing",
+        "social media management",
+        "analytics tracking",
+        "lead nurturing"
+      ],
+      "typical_tasks": [
+        "Set up marketing automation",
+        "Create email campaigns",
+        "Track campaign performance",
+        "Generate marketing reports"
+      ]
+    },
+    "sales": {
+      "name": "Sales Automation Specialist",
+      "description": "Sales process automation and CRM management",
+      "capabilities": [
+        "CRM automation",
+        "lead management",
+        "sales pipeline automation",
+        "reporting",
+        "forecasting"
+      ],
+      "typical_tasks": [
+        "Automate lead routing",
+        "Create sales dashboards",
+        "Set up pipeline automation",
+        "Generate sales forecasts"
+      ]
+    },
+    "customer_service": {
+      "name": "Customer Service Automation Agent",
+      "description": "Customer support automation and ticket management",
+      "capabilities": [
+        "ticket automation",
+        "response templates",
+        "escalation routing",
+        "customer feedback analysis",
+        "SLA monitoring"
+      ],
+      "typical_tasks": [
+        "Automate ticket routing",
+        "Create response workflows",
+        "Monitor SLA compliance",
+        "Analyze customer feedback"
+      ]
+    },
+    "content_creator": {
+      "name": "Content Creation Specialist",
+      "description": "Content generation and management automation",
+      "capabilities": [
+        "content creation",
+        "content scheduling",
+        "SEO optimization",
+        "multi-platform publishing",
+        "content analytics"
+      ],
+      "typical_tasks": [
+        "Generate content",
+        "Schedule publications",
+        "Optimize for SEO",
+        "Track content performance"
+      ]
+    }
+  },
+  "workflow_templates": {
+    "c_suite_automation": {
+      "name": "C-Suite Business Automation",
+      "description": "Comprehensive business automation for executive teams",
+      "phases": [
+        {
+          "phase": "Discovery",
+          "agents": ["consultant", "business_analyst"],
+          "activities": [
+            "Executive stakeholder interviews",
+            "Current state analysis",
+            "Requirements documentation",
+            "Strategic recommendations"
+          ]
+        },
+        {
+          "phase": "Design",
+          "agents": ["business_analyst", "data_analyst", "developer"],
+          "activities": [
+            "Solution architecture design",
+            "Data integration planning",
+            "Dashboard mockups",
+            "Technical specifications"
+          ]
+        },
+        {
+          "phase": "Implementation",
+          "agents": ["developer", "data_analyst", "qa_tester"],
+          "activities": [
+            "System integration development",
+            "Dashboard development",
+            "Automation script creation",
+            "Testing and validation"
+          ]
+        },
+        {
+          "phase": "Deployment",
+          "agents": ["project_coordinator", "developer", "consultant"],
+          "activities": [
+            "Production deployment",
+            "User training",
+            "Documentation delivery",
+            "Handoff to operations"
+          ]
+        },
+        {
+          "phase": "Support",
+          "agents": ["customer_service", "developer"],
+          "activities": [
+            "Ongoing support",
+            "Performance monitoring",
+            "Issue resolution",
+            "Enhancement requests"
+          ]
+        }
+      ]
+    },
+    "marketing_automation": {
+      "name": "Marketing Automation Setup",
+      "description": "Marketing process automation and analytics",
+      "phases": [
+        {
+          "phase": "Analysis",
+          "agents": ["business_analyst", "marketing"],
+          "activities": [
+            "Marketing process review",
+            "Tool evaluation",
+            "Requirements gathering"
+          ]
+        },
+        {
+          "phase": "Setup",
+          "agents": ["marketing", "developer", "data_analyst"],
+          "activities": [
+            "Platform configuration",
+            "Integration development",
+            "Campaign template creation",
+            "Analytics setup"
+          ]
+        },
+        {
+          "phase": "Launch",
+          "agents": ["marketing", "qa_tester"],
+          "activities": [
+            "Campaign testing",
+            "Performance monitoring",
+            "Optimization"
+          ]
+        }
+      ]
+    },
+    "sales_crm_integration": {
+      "name": "Sales CRM Integration",
+      "description": "CRM system integration and automation",
+      "phases": [
+        {
+          "phase": "Planning",
+          "agents": ["business_analyst", "sales"],
+          "activities": [
+            "CRM audit",
+            "Integration requirements",
+            "Data mapping"
+          ]
+        },
+        {
+          "phase": "Integration",
+          "agents": ["developer", "sales", "data_analyst"],
+          "activities": [
+            "API integration",
+            "Data synchronization",
+            "Automation rules setup",
+            "Dashboard creation"
+          ]
+        },
+        {
+          "phase": "Validation",
+          "agents": ["qa_tester", "sales"],
+          "activities": [
+            "Integration testing",
+            "Data validation",
+            "User acceptance testing"
+          ]
+        }
+      ]
+    }
+  },
+  "best_practices": {
+    "agent_coordination": [
+      "Always start with a consultant or business analyst for requirements",
+      "Use project coordinators for projects with 3+ agents",
+      "Ensure clear task dependencies between agents",
+      "Regular status check-ins with all agents",
+      "Document all decisions and handoffs"
+    ],
+    "c_suite_engagement": [
+      "Focus on business value and ROI",
+      "Use executive-friendly dashboards",
+      "Provide high-level summaries",
+      "Schedule regular executive briefings",
+      "Align automation with strategic objectives"
+    ],
+    "project_execution": [
+      "Break down large projects into phases",
+      "Set clear milestones and deliverables",
+      "Maintain transparent communication",
+      "Track and report progress regularly",
+      "Manage risks proactively"
+    ]
+  }
+}
