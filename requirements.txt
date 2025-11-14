@@ -1,0 +1,13 @@
+# Project Manager Agent Requirements
+# This system uses only Python standard library
+# No external dependencies required!
+
+# Python 3.7+ is required
+# The following are standard library modules used:
+# - json
+# - os
+# - typing
+# - datetime
+# - enum
+# - argparse
+# - sys
